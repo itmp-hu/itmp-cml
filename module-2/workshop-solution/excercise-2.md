@@ -11,15 +11,8 @@ nano Dockerfile
 - mentsük el CTRL-X-el
 
 ```
-nano entrypoint.sh
-```
-
-- másoljuk bele a mellékelt entrypoint.sh tartalmát
-- mentsük el CTRL-X-el
-
-```
 docker build -t alpcml .
-docker inspect alpcml | grep Id | cut -d: -f3
+docker inspect alpcml | grep Id
 docker save -o alpcml.tar alpcml:latest
 ```
 
