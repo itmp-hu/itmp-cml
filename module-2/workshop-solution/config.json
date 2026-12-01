@@ -1,11 +1,25 @@
 {
   "docker": {
-    "image": "deb12cml:latest",
     "mounts": [
       "type=bind,source=cfg/boot.sh,target=/boot.sh"
+    ],
+    "caps": [
+      "CHOWN",
+      "DAC_OVERRIDE",
+      "FOWNER",
+      "FSETID",
+      "KILL",
+      "NET_BIND_SERVICE",
+      "NET_RAW",
+      "SETFCAP",
+      "SETGID",
+      "SETPCAP",
+      "SETUID",
+      "SYS_CHROOT",
+      "NET_ADMIN",
+      "SYS_ADMIN"
     ]
   },
-  "shell": "/bin/bash",
   "day0cmd": [ "/bin/bash", "/boot.sh" ],
   "busybox": true
 }
