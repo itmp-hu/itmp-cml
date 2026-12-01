@@ -1,4 +1,4 @@
-![itmp-mysql-alapok](./assets/itmp-cml-banner.png)
+![itmp-cml](./assets/itmp-cml-banner.png)
 
 # Cisco Modeling Labs (CML) a gyakorlatban
 ## ITMP Klub képzés infotanároknak
