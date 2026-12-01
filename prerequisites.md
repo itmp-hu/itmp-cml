@@ -1,0 +1,38 @@
+# Telepítendő szoftverek:
+
+- VMWare Workstation Pro: 
+https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html
+
+- Cisco Modeling Labs OVA (vagy saját telepítés)
+https://software.cisco.com/download/home/286193282/type/286326381/release/CML-Free
+Beállítások:
+- a Virtual Network Editor-ban hozzunk létre két host-only típusú hálózatot: VMnet1 (192.168.11.0/24) és VMnet2 (192.168.22.0/24)
+- a virtuális gépben 4 GB RAM elegendő, 4 processzormag, plusz két hálózati kártya a két VMnet hálózathoz
+- az inicializálásnál engedélyezzük a Patty és az MCP komponenseket is
+
+- Alpine Linux virtuális gépek
+Google Drive-ról letölthetők: https://shorturl.at/KJ46k
+- alpinebase.qcow2
+- AlpineDocker.ova
+
+- Python
+https://www.python.org/downloads/windows/
+
+- Terraform
+Leírás: https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli
+Letöltés: https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_windows_amd64.zip
+
+- Claude Desktop
+https://claude.com/download
+Telepítsük fel, lépjünk be a fiókunkba, majd a Help / Troubleshooting /Enable developer mode... segítségével aktiváljuk a fejlesztő üzemmódot. Ezután meg kell jelennie a hamburgermenüben a Developer menüpontnak is. Egyelőre lépjünk ki az alkalmazásból.
+
+- NodeJS
+https://nodejs.org/en/download
+
+- Terminál emulációs program
+Putty: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+SuperPutty: https://sourceforge.net/projects/superputty.mirror/files/1.4.0.8/SuperPuttySetup-v1.4.0.8.msi/download
+
+- VNC kliens
+TightVNC: https://www.tightvnc.com/download/
+Egyéb kliens (RealVNC, UltraVNC) is megfelelő.

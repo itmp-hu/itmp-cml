@@ -1,0 +1,123 @@
+{
+  "mcpServers": {
+    "Cisco Modeling Labs CML": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://192.168.0.172/mcp",
+        "--header",
+        "X-Authorization:${CML_AUTH_HEADER}"
+      ],
+      "env": {
+        "CML_AUTH_HEADER": "Basic YWRtaW46Q2lzY28xMjM=",
+        "NODE_TLS_REJECT_UNAUTHORIZED": "0"
+      }
+    }
+  },
+  "coworkUserFilesPath": "C:\\Users\\Laca\\Claude",
+  "preferences": {
+    "coworkBrowserToolsEnabled": false,
+    "coworkPreferredBrowser": "built_in",
+    "launchPreviewPersistedWorkspaces": [],
+    "launchPreviewSessionScopedSessions": [],
+    "coworkLegacyRootGrantsPruned": true,
+    "coworkScheduledTasksEnabled": false,
+    "coworkHipaaRestricted": false,
+    "orgWorkAcrossAppsDisabled": true,
+    "ccdScheduledTasksEnabled": false,
+    "httpCacheZstdLatched": true,
+    "dnsRetrySoonerLatched": true,
+    "pageCodeCacheOffLatched": true,
+    "errorReportsToIntakeLatched": true,
+    "bypassPermissionsGateByAccount": {
+      "a32bdd5c-4a1a-4f73-9bf9-80551e53786e": false
+    },
+    "coworkWebSearchEnabled": true,
+    "coworkModelAutoFallbackByAccount": {
+      "a32bdd5c-4a1a-4f73-9bf9-80551e53786e": true
+    },
+    "remoteToolsDeviceName": "lenovolaptop",
+    "epitaxyPrefs": {
+      "dframe-group-scopes": {},
+      "dframe-local-slice": {
+        "pinnedOrder": [],
+        "homeProjectsPinnedOrder": []
+      },
+      "dframe-code-sections": {
+        "a32bdd5c-4a1a-4f73-9bf9-80551e53786e/827d579c-12bc-47e9-b949-59838080207e": {
+          "sections": [
+            {
+              "id": "pinned",
+              "kind": "pinned",
+              "v": 2,
+              "name": "",
+              "order": 0,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            },
+            {
+              "id": "routines",
+              "kind": "routines",
+              "v": 2,
+              "name": "",
+              "order": 1,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": true,
+              "shown": false
+            },
+            {
+              "id": "sessions",
+              "kind": "sessions",
+              "v": 2,
+              "name": "",
+              "order": 2,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            }
+          ],
+          "migratedFrom": 1,
+          "prefsSeeded": true
+        }
+      },
+      "desktop-frame.paneStore.v1": {
+        "state": {
+          "extraPanesByMode": {},
+          "colWeightsByMode": {},
+          "rowSplit": 0.5,
+          "draftNonce": 0,
+          "lastPrimaryCodeSession": null
+        },
+        "version": 4
+      },
+      "starred-local-routines": [],
+      "starred-session-groups": [],
+      "starred-local-code-sessions": [],
+      "starred-cowork-spaces": []
+    },
+    "customShortcutsLatched": true
+  }
+}

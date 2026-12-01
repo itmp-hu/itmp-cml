@@ -1,0 +1,11 @@
+{
+  "docker": {
+    "image": "deb12cml:latest",
+    "mounts": [
+      "type=bind,source=cfg/boot.sh,target=/boot.sh"
+    ]
+  },
+  "shell": "/bin/bash",
+  "day0cmd": [ "/bin/bash", "/boot.sh" ],
+  "busybox": true
+}
