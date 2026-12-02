@@ -38,7 +38,7 @@ ip route add default via 192.168.1.1
 
 7. A CML-ben helyezzünk el két External Connector-t a laborban, a LAN1 és LAN2 bridge-ekre csatlakoztatva.
 
-8. Kössük össze egy őket egy router egy-egy portjával, konfiguráljuk be a routert és teszteljük a PC-kről egymás elérését.
+8. Kössük össze őket egy router egy-egy portjával, konfiguráljuk be a routert és teszteljük a PC-kről egymás elérését.
 
 
 
