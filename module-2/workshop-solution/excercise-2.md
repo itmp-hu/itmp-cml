@@ -1,6 +1,7 @@
 # 2. gyakorlat megoldása
 
-- A kontroller gépen elkészíthetjük az image-et:
+- Az image-et egy Linux gépen készítsük el. Ez lehet maga a CML kontroller is, 
+ehhez a sysadmin felhasználót hozzá kell adni a docker csoporthoz:
 ```
 mkdir sajat
 cd sajat
