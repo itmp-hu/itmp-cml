@@ -47,6 +47,7 @@ Egyéb kliens (RealVNC, UltraVNC) is megfelelő.
     - Windows Hypervisor Platform
     - Virtual Machine Platform
     - Windows Sandbox
+    - Local Group Policy / Computer Configuration / Administrative Templates / System / Device Guard beállításánál a Virtualization based security értékét disabledre kell állítani.
 2. BCD beállítások módosítása (rendszergazdai CMD):
     - bcdedit /set "{current}" hypervisorlaunchtype off
     - bcdedit /set "{current}" vsmlaunchtype off
@@ -60,3 +61,4 @@ Egyéb kliens (RealVNC, UltraVNC) is megfelelő.
 6. VMware ellenőrzése:
     - Nested Virtualization engedélyezése a virtuális gép beállításaiban.
     - AMD-V/RVI támogatás ellenőrzése.
+

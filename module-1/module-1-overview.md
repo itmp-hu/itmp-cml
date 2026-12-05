@@ -63,11 +63,16 @@ Adjunk különböző prioritásokat az eszközöknek, és figyeljük meg az indu
 
 Ha saját terminál-emulációs szoftvert (pl. PuTTY) szeretnénk használni a konzol és/vagy VNC kapcsolatokhoz, akkor a PATty szolgáltatást állítsuk be. Ennek segítségével a kontroller gép adott portjára csatlakozva el tudjuk érni a megfelelő kezelőfelületet. Lépései:
 
-1. A kontroller gépen a /etc/default/patty.env fájlban tegyünk módosításokat:POLL=5-vnc -serial: engedélyezzük
+1. A kontroller gépen a /etc/default/patty.env fájlban tegyünk módosításokat: 
+    POLL=5 
+    -vnc 
+    -serial: engedélyezzük
 2. A Cockpit segítségével indítsuk újra a szolgáltatást: a Services menüben a virl2-patty szolgáltatást keressük (vagy a kontroller gépen adjuk ki a systemctl restart virl2-patty parancsot)
 3. A kezelőfelületen az eszköz beállításainál helyezzünk el egy címkét (Tags):
     - CLI konzolhoz: serial:portszám
-    - VNC grafikus konzolhoz: vnc:portszámMegjegyzés: a portszámok 2000 és 7999 közé eshetnek, VNC-nél ajánlott 5900-tól indítani.
+    - VNC grafikus konzolhoz: vnc:portszám
+    
+Megjegyzés: a portszámok 2000 és 7999 közé eshetnek, VNC-nél ajánlott 5900-tól indítani.
 4. Telnet vagy VNC szoftver segítségével csatlakozzunk az adott portra. Jól jöhet a SuperPuTTY, Tabby vagy hasonló többablakos kliens használata.
 
 ### 7. gyakorlat: 
