@@ -41,20 +41,20 @@ Egyéb kliens (RealVNC, UltraVNC) is megfelelő.
 # Segítség Windows 11 esetén
 
 1. Windows-szolgáltatások kikapcsolása (optionalfeatures):
-•	Hyper-V
-•	Windows Hypervisor Platform
-•	Virtual Machine Platform
-•	Windows Sandbox
+    - Hyper-V
+    - Windows Hypervisor Platform
+    - Virtual Machine Platform
+    - Windows Sandbox
 2. BCD beállítások módosítása (rendszergazdai CMD):
-•	bcdedit /set "{current}" hypervisorlaunchtype off
-•	bcdedit /set "{current}" vsmlaunchtype off
+    - bcdedit /set "{current}" hypervisorlaunchtype off
+    - bcdedit /set "{current}" vsmlaunchtype off
 3. VBS kikapcsolása:
-•	Windows Biztonság → Eszközbiztonság → Magelkülönítés.
-•	Memóriaintegritás kikapcsolása.
+    - Windows Biztonság → Eszközbiztonság → Magelkülönítés.
+    - Memóriaintegritás kikapcsolása.
 4. Számítógép újraindítása.
 5. Ellenőrzés PowerShellben:
-•	Get-CimInstance Win32_ComputerSystem | Select-Object HypervisorPresent
-•	Elvárt eredmény: False.
+    - Get-CimInstance Win32_ComputerSystem | Select-Object HypervisorPresent
+    - Elvárt eredmény: False.
 6. VMware ellenőrzése:
-•	Nested Virtualization engedélyezése a virtuális gép beállításaiban.
-•	AMD-V/RVI támogatás ellenőrzése.
+    - Nested Virtualization engedélyezése a virtuális gép beállításaiban.
+    - AMD-V/RVI támogatás ellenőrzése.
