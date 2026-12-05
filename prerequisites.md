@@ -3,12 +3,14 @@
 - VMWare Workstation Pro: 
 https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html
 
-- Cisco Modeling Labs OVA (vagy saját telepítés)
-https://software.cisco.com/download/home/286193282/type/286326381/release/CML-Free
-Beállítások:
-- a Virtual Network Editor-ban hozzunk létre két host-only típusú hálózatot: VMnet1 (192.168.11.0/24) és VMnet2 (192.168.22.0/24)
-- a virtuális gépben 4 GB RAM elegendő, 4 processzormag, plusz két hálózati kártya a két VMnet hálózathoz
-- az inicializálásnál engedélyezzük a Patty és az MCP komponenseket is
+- Cisco Modeling Labs OVA (vagy saját telepítés), és refplat-20261113-frre-iso.zip letöltése
+    - https://software.cisco.com/download/home/286193282/type/286326381/release/CML-Free
+    - Dokumentáció: http://developer.cisco.com/docs/modeling-labs/cml-free/#installing-cml-free
+    - Guide: https://developer.cisco.com/docs/modeling-labs/cml-installation-guide/
+    - Beállítások:
+        - a Virtual Network Editor-ban hozzunk létre két host-only típusú hálózatot: VMnet1 (192.168.11.0/24) és VMnet2 (192.168.22.0/24)
+        - a virtuális gépben 4 GB RAM elegendő, 4 processzormag, plusz két hálózati kártya a két VMnet hálózathoz
+        - az inicializálásnál engedélyezzük a Patty és az MCP komponenseket is
 
 - Alpine Linux virtuális gépek
 Google Drive-ról letölthetők: https://shorturl.at/KJ46k
